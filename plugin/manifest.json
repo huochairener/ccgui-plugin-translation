@@ -1,7 +1,7 @@
 {
   "id": "translation",
   "name": "轻译",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "tier": "js",
   "sdkVersion": "^0.3.25",
   "author": "huochairener",
@@ -9,7 +9,7 @@
   "license": "MIT",
   "icon": "docs/icon.png",
   "screenshots": ["docs/screenshots/panel.png", "docs/screenshots/reply.png", "docs/screenshots/settings.png"],
-  "keywords": ["translate", "translation", "language", "bing", "google", "baidu", "aliyun", "youdao", "ai"],
+  "keywords": ["translate", "translation", "language", "bing", "google", "baidu", "aliyun", "youdao"],
   "description": "选中文字右键翻译、状态栏自动翻译，以及模型回复旁的单条翻译。支持 Bing、Google、百度、阿里云、有道和自定义 AI。",
   "permissions": [
     "storage", "ui:status-bar", "ui:overlay", "ui:settings-section", "theme",
